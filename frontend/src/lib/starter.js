@@ -49,12 +49,13 @@ const FIVE_BY_FIVE = [
 // The user's choices, in the order they came:
 //   - Width above all — broad shoulders and a wide frame. The side delts and the lats come
 //     first: a lateral raise on every lifting day, early on Monday and Friday, and two lat
-//     pulldowns on Wednesday — wide grip for width, parallel grip for the stretch.
+//     pulldowns on Wednesday — wide grip for width, narrow underhand for the stretch.
 //   - Monday is the chest day (both presses and both flies); Friday's dips are its second day.
 //   - One leg day: two left the user too sore for the other days. On Tuesday, so the legs are
-//     recovered for weekend football; the back day after it rows chest-supported or braced on a
-//     bench, so sore hamstrings and lower back stay out of it.
-//   - The back day uses lifts the user knows, the best-proven ones, and one cable station only.
+//     recovered for weekend football; the back day after it leads its rows with a chest-supported
+//     machine, so sore hamstrings and lower back stay out of the heaviest one.
+//   - The back day is the user's own picks (wide and narrow underhand pulldowns, chest-supported
+//     machine row, seated cable row, seated rope face pull), set up for hypertrophy.
 //   - The arm day on Friday, so Monday follows two days off.
 //   - Abs are the user's own: the plan carries no ab work (the waist comes from the cut; the plan
 //     doc keeps the ab technique for reference).
@@ -92,19 +93,19 @@ const GPLAN_SOLID = [
     lift('0594', 3, [12, 15], 60),                                  // seated calf raise
     inclineWalk
   ]],
-  // Back, rebuilt around the best-proven lifts the user knows (2026-11-06), with one cable
-  // station only: the lat pulldown, its handle swapped between the two pulldowns. Wide grip for
-  // width, the parallel grip for the full stretch, a chest-supported T-bar row for thickness (no
-  // lower back or hamstrings the day after legs), a one-arm dumbbell row braced on the bench, and
-  // the delts and biceps on dumbbells and the machine.
+  // Back, built with the user from their picks (2026-11-30), for hypertrophy: the gym's pulldown
+  // has a wide and a medium neutral handle and a narrow underhand one. Two pulldowns for width
+  // and the long lat stretch, a chest-supported machine row (heavy, stable, no lower back the day
+  // after legs) and the seated cable row (full stretch forward) for thickness, then a seated rope
+  // face pull for the upper back and rear delts. Mostly 8–12 reps, taken close to failure.
   ['g-upper-b', '상체 B · 등', 'pullup', [
-    lift('2330', 4, [8, 10], 120, { ...first, note: '와이드 그립: 손은 어깨보다 한 뼘씩 넓게 · 가슴을 들고 바를 쇄골 쪽으로 · 팔꿈치를 옆구리로 끌어내리기' }),  // wide-grip lat pulldown
-    lift('0818', 3, [10, 12], 90, { note: '같은 기구에서 패럴렐(V) 손잡이로 바꾸기 · 맨 위에서 광배를 쭉 늘리고 팔꿈치를 엉덩이 쪽으로' }),  // parallel-grip lat pulldown
-    lift('0606', 3, [8, 10], 120, { note: '가슴을 패드에 대고 · 날개뼈를 모으며 팔꿈치를 뒤로 · 기구가 없으면 체스트 서포트 머신 로우' }),  // chest-supported T-bar row
-    lift('0292', 3, [10, 12], 75, { note: '벤치에 한 손과 한 무릎을 대고 · 팔꿈치를 엉덩이 쪽으로 · 왼팔부터, 횟수는 한 팔 기준' }),  // one-arm dumbbell row
+    lift('2330', 4, [8, 12], 120, { ...first, note: '와이드 그립 (손바닥이 마주보는 넓은 손잡이) · 가슴을 들고 팔꿈치를 옆구리로 끌어내리기 · 맨 위에서 광배를 쭉 늘리기' }),  // wide-grip lat pulldown
+    lift('0245', 3, [8, 12], 90, { note: '좁은 언더그립 (손바닥이 나를 향하게) · 팔꿈치를 엉덩이 쪽으로 · 팔꿈치가 아픈 주에는 어깨보다 조금 넓은 패럴렐 그립으로' }),  // narrow underhand pulldown
+    lift('1350', 3, [8, 12], 120, { note: '가슴을 패드에 대고 · 날개뼈를 모으며 팔꿈치를 뒤로 · 허리 · 허벅지 뒤는 쉬게' }),  // chest-supported machine row
+    lift('0861', 3, [10, 12], 90, { note: '앞으로 보낼 때 등을 쭉 늘리고, 당길 때 가슴을 들고 날개뼈 모으기 · 상체를 흔들지 않기' }),  // seated cable row
+    lift('0203', 3, [12, 15], 60, { note: '페이스풀: 랫풀다운 기구나 높은 케이블에 로프를 걸고 앉아서 · 얼굴 쪽으로 당기며 팔꿈치를 벌리고 등 조이기' }),  // seated rope face pull
     lift('0334', 4, [12, 15], 60, { note: SMALL_LAST }),            // dumbbell lateral raise
-    lift('0602', 3, [12, 15], 60, { note: '팔은 살짝 굽힌 채, 날개뼈 말고 어깨 뒤로 벌리기' }),  // reverse pec deck
-    lift('0447', 3, [8, 10], 75),                                   // EZ-bar curl
+    lift('0447', 3, [8, 10], 75, { note: 'EZ바나 덤벨로 · 팔꿈치가 아프면 빼기' }),  // EZ-bar curl
     inclineWalk
   ]],
   // Dips open it: the lower chest and the triceps in one lift, and the chest's second day of the
